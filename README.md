@@ -5,7 +5,7 @@
 
 # PennyWise
 
-PennyWise is a modern and intuitive web application for managing and tracking personal financial transactions. The application allows users to monitor expenses and income, manage multiple bank cards, and analyze financial patterns through interactive charts and detailed reports.
+PennyWise is a modern and intuitive web application for managing and tracking personal financial transactions. The application allows users to monitor expenses and income, manage multiple bank cards, and analyze financial patterns through interactive charts and detailed reports. https://www.youtube.com/watch?v=B-MIYFKmTgE
 
 ## Features
 
